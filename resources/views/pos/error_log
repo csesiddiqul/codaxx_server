@@ -1,0 +1,4 @@
+[03-Nov-2024 00:48:58 UTC] PHP Warning:  fread() expects parameter 1 to be resource, bool given in /home/codaxx3/public_html/resources/views/pos/pos.blades.php on line 377
+[03-Nov-2024 00:48:58 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, bool given in /home/codaxx3/public_html/resources/views/pos/pos.blades.php on line 381
+[24-Feb-2025 05:11:24 UTC] PHP Warning:  fread() expects parameter 1 to be resource, bool given in /home/codaxx3/public_html/resources/views/pos/pos.blades.php on line 377
+[24-Feb-2025 05:11:24 UTC] PHP Warning:  fclose() expects parameter 1 to be resource, bool given in /home/codaxx3/public_html/resources/views/pos/pos.blades.php on line 381

@@ -1,0 +1,1 @@
+<h2>Order has Confirmed</h2>
